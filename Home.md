@@ -7,7 +7,7 @@ Just a few lines to play a audio files. Current Supported File formats: .wav, mp
 .wav File:
 ```java
 public class PlayAudio{
-    public static void main(String[] args){
+    public static void main(String[] args)throws LineUnavailableException, IOException {
         AudioWAV playWaveFile = new AudioWAV("/Users/rishon/randomSound.wav");
         playWaveFile.play();
     }
