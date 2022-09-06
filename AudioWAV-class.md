@@ -25,6 +25,6 @@ Here is a list of functions in the AudioWAV class:
 |```getAudioInputStreamStream()```| returns the instance of```Java.sound.sampled.AudioInputStream``` class |
 |```deleteFile()```| deletes the given Audio file.|
 | ```getFilePath()```| returns the file path|
-|```getFileName```| returns the file name |
+|```getFileName()```| returns the file name |
 
 now you know what each function does, now you can implement it in your program.
