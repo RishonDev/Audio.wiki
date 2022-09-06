@@ -21,5 +21,10 @@ Here is a list of functions in the AudioWAV class:
 |```drain()``` | Drains queued data from the line by continuing data I/O until the data line's internal buffer has been emptied. This method blocks until the draining is complete. |
 | ```getLengthOfMedia()```| Gets the total media length(or time length of the audio)|
 | ```setSecondsPlayed(float secondsPlayed())```| Sets the starting point of the media. if it's 1 second, it will skip one second and etc.|
+|```playRepeatedly(int numberOfTimesToBePlayed)```| loops the audio the number of times passed to the parameter 
+|```getAudioInputStreamStream()```| returns the instance of```Java.sound.sampled.AudioInputStream``` class |
+|```deleteFile()```| deletes the given Audio file.|
+| ```getFilePath()```| returns the file path|
+|```getFileName```| returns the file name |
 
-
+now you know what each function does, now you can implement it in your program.
