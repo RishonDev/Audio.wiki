@@ -13,7 +13,7 @@ Here is a list of functions in the AudioWAV class:
 | ----------- | ----------- |
 | ```setFile(String File)```| changes the file passed through the argument ```File```|
 | ```getFile()```  | Returns the instance of the ```java.io.File``` class containing the ```.wav``` file|
-| ```getClip()```  | returns the intense of the ```javax.sound.sampled.Clip``` class|
+| ```getClip()```  | returns the instance of the ```javax.sound.sampled.Clip``` class|
 |```play()```      | plays the given audio file passed to the ```setFile()``` Function or the constructor AudioWav()|
 |```start()```    | starts playing the given audio file.it requires a loop with ```Thread.sleep()``` to continue playing.|
 | ```stop()```    | stops playing the file.|
